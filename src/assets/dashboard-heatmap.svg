@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520">
+  <defs>
+    <filter id="shadow" x="-50%" y="-50%" width="200%" height="200%">
+      <feDropShadow dx="0" dy="18" stdDeviation="30" flood-color="#000" flood-opacity="0.18" />
+    </filter>
+    <linearGradient id="screenGrad" x1="0" x2="0" y1="0" y2="1">
+      <stop offset="0%" stop-color="#f7fff9" />
+      <stop offset="100%" stop-color="#e9fff0" />
+    </linearGradient>
+    <linearGradient id="spec" x1="0" x2="1">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.5" />
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+
+  <!-- device mockup with shadow for photorealistic feel -->
+  <g transform="translate(70,40)">
+    <rect width="760" height="440" rx="18" fill="#0f1720" filter="url(#shadow)" />
+    <rect x="12" y="10" width="736" height="420" rx="12" fill="#071012" />
+
+    <!-- screen area -->
+    <rect x="28" y="28" width="700" height="384" rx="8" fill="url(#screenGrad)" />
+
+    <!-- subtle reflection -->
+    <rect x="28" y="28" width="700" height="384" rx="8" fill="url(#spec)" />
+
+    <!-- heatmap tiles (photorealistic shading) -->
+    <g transform="translate(54,54)">
+      <!-- create 6x10 tiles -->
+      <!-- use varying opacities and tiny inner shadows to simulate texture -->
+      <!-- row 1 -->
+      <rect x="0" y="0" width="62" height="50" rx="6" fill="#dfffe1" />
+      <rect x="70" y="0" width="62" height="50" rx="6" fill="#b7f3c8" />
+      <rect x="140" y="0" width="62" height="50" rx="6" fill="#7fe39f" />
+      <rect x="210" y="0" width="62" height="50" rx="6" fill="#4fcf7f" />
+      <rect x="280" y="0" width="62" height="50" rx="6" fill="#2aa85f" />
+      <rect x="350" y="0" width="62" height="50" rx="6" fill="#1a7a43" />
+      <rect x="420" y="0" width="62" height="50" rx="6" fill="#2aa85f" />
+      <rect x="490" y="0" width="62" height="50" rx="6" fill="#7fe39f" />
+      <rect x="560" y="0" width="62" height="50" rx="6" fill="#b7f3c8" />
+      <rect x="630" y="0" width="62" height="50" rx="6" fill="#e9fff0" />
+
+      <!-- row 2 -->
+      <rect x="0" y="64" width="62" height="50" rx="6" fill="#f0fff6" />
+      <rect x="70" y="64" width="62" height="50" rx="6" fill="#dcffeb" />
+      <rect x="140" y="64" width="62" height="50" rx="6" fill="#bff6d0" />
+      <rect x="210" y="64" width="62" height="50" rx="6" fill="#8fe9ad" />
+      <rect x="280" y="64" width="62" height="50" rx="6" fill="#56d083" />
+      <rect x="350" y="64" width="62" height="50" rx="6" fill="#2aa85f" />
+      <rect x="420" y="64" width="62" height="50" rx="6" fill="#2aa85f" />
+      <rect x="490" y="64" width="62" height="50" rx="6" fill="#8fe9ad" />
+      <rect x="560" y="64" width="62" height="50" rx="6" fill="#bff6d0" />
+      <rect x="630" y="64" width="62" height="50" rx="6" fill="#eefeef" />
+
+      <!-- hotspots with glow -->
+      <g>
+        <circle cx="360" cy="120" r="22" fill="#ffd75b" opacity="0.95" />
+        <circle cx="360" cy="120" r="36" fill="#ffd75b" opacity="0.12" />
+        <circle cx="300" cy="80" r="14" fill="#ffd75b" opacity="0.86" />
+      </g>
+    </g>
+
+    <!-- small UI elements: top stats -->
+    <g transform="translate(68,18)">
+      <rect x="0" y="-2" width="120" height="40" rx="8" fill="#ffffff" opacity="0.06" />
+      <text x="8" y="22" fill="#fff" font-size="14" font-family="Verdana">Posse 62% · xG 1.8 · Chutes 14</text>
+    </g>
+  </g>
+</svg>
